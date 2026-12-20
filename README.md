@@ -6,6 +6,7 @@ A project repository for ToDoApp.
 
 - `LICENSE`
 - `My To DO App/`
+- `README.md`
 - `furry/`
 - `fury/`
 
